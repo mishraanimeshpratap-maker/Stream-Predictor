@@ -52,7 +52,7 @@ stream-predictor/
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/stream-predictor.git
+git clone https://github.com/manimesh2008/stream-predictor.git
 cd stream-predictor
 pip install -r requirements.txt
 ```
